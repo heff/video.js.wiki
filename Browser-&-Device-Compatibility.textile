@@ -3,3 +3,15 @@ Please help test an update this compatibility table.
 |_. |_. Playback Used |_. Notes |
 | *_Internet Explorer_* | | |
 | IE6-IE8 | Flash | ... |
+| *_Gecko_* | | |
+| "Firefox WebM Build":http://nightly.mozilla.org/webm/ | ... | ... |
+| "Firefox 3.6":http://mozilla.com/en-US/firefox/all.html | ... | ... |
+| "Firefox 3.5":http://www.mozilla.com/en-US/firefox/all-older.html | ... | ... |
+| "Firefox 3-":http://releases.mozilla.org/pub/mozilla.org/firefox/releases/latest-3.0/ | Flash | ... |
+| "Camino 2.1α":http://caminobrowser.org/download/releases/nightly/ | ... | ... |
+| "Camino 2-":http://caminobrowser.org/ | Flash | ... |
+| xxx | ... | ... |
+| xxx | ... | ... |
+| xxx | ... | ... |
+| xxx | ... | ... |
+| xxx | ... | ... |
