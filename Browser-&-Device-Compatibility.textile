@@ -1,0 +1,5 @@
+Please help test an update this compatibility table.
+
+|_. |_. Playback Used |_. Notes |
+| *_Internet Explorer_* | | |
+| IE6-IE8 | Flash | ... |
