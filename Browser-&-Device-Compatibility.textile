@@ -28,8 +28,10 @@ Please help test an update this compatibility table.
 | "Firefox Mobile":http://firefox.com/mobile | ... | ... |
 | Blackberry Bold 9000 | ... | ... |
 | Blackberry Curve 8900 | ... | ... |
-| "Nokia N96 ==(Symbian S60)==":http://www.nokia.co.uk/support/product-support/n96/specifications | ... | ... |
-| xxx | ... | ... |
-| xxx | ... | ... |
-| xxx | ... | ... |
-| xxx | ... | ... |
+| "Nokia N96":http://www.nokia.co.uk/support/product-support/n96/specifications ==(Symbian S60)== | ... | ... |
+| *_Opera_* | | |
+| "Opera 10.54 (WebM)":http://labs.opera.com/ | ... | ... |
+| "Opera 10.50":http://opera.com/browser/ | ... | ... |
+| "Opera 10.10-":http://www.opera.com/browser/download/?ver=10.10 | Flash | ... |
+| "Opera Mobile":http://www.opera.com/mobile/ | ... | ... |
+| "Opera Mini":http://www.opera.com/mini/ | ... | ... |
