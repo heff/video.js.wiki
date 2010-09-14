@@ -21,7 +21,7 @@ Please help test an update this compatibility table. The table is based on the V
 | "iCab":http://icab.de/ | ... | ... |
 | "OWB 1.7 MorphOS":http://www.amiga.org/forums/showthread.php?p=546444 | ... | ... |
 | *_Handhelds_* | | |
-| iPad (3.2) | ... | ... |
+| iPad (3.2) | HTML5-MP4 | Uses built-in controls |
 | iPhone OS 4β | ... | ... |
 | iPhone OS 3.x | ... | ... |
 | iPhone OS 2 | ... | ... |
