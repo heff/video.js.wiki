@@ -1,1 +1,3 @@
-Welcome to the video-js wiki!
+Welcome to the VideoJS wiki!
+
+[[Browser & Device Compatibility]]
