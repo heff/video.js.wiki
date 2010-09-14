@@ -10,6 +10,16 @@ Please help test an update this compatibility table.
 | "Firefox 3-":http://releases.mozilla.org/pub/mozilla.org/firefox/releases/latest-3.0/ | Flash | ... |
 | "Camino 2.1α":http://caminobrowser.org/download/releases/nightly/ | ... | ... |
 | "Camino 2-":http://caminobrowser.org/ | Flash | ... |
+| *_WebKit_* | | |
+| "Chromium 6 (Chrome Nightly)":http://build.chromium.org/buildbot/snapshots/ | ... | ... |
+| "Chrome 3+":http://www.google.com/chrome | ... | ... |
+| "Safari 3, 4 (Mac)":http://apple.com/safari/download/ | ... | ... |
+| "Safari 3, 4 (PC)":http://apple.com/safari/download/ | ... | ... |
+| "OmniWeb":http://www.omnigroup.com/applications/omniweb/ | ... | ... |
+| "iCab":http://icab.de/ | ... | ... |
+| "OWB 1.7 MorphOS":http://www.amiga.org/forums/showthread.php?p=546444 | ... | ... |
+| xxx | ... | ... |
+| xxx | ... | ... |
 | xxx | ... | ... |
 | xxx | ... | ... |
 | xxx | ... | ... |
