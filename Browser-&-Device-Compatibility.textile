@@ -6,6 +6,7 @@ Please help test an update this compatibility table. The table is based on the V
 | *_Internet Explorer_* | | |
 | IE6-IE8 | Flash | ... |
 | *_Gecko_* | | |
+| "Minefield ==(Firefox Nightly)==":http://nightly.mozilla.org/ | HTML5-WEBM/OGG | From 2010-06-09 onwards |
 | "Firefox WebM Build":http://nightly.mozilla.org/webm/ | HTML5-WEBM/OGG | ... |
 | "Firefox 3.6":http://mozilla.com/en-US/firefox/all.html | HTML5-OGG | ... |
 | "Firefox 3.5":http://www.mozilla.com/en-US/firefox/all-older.html | HTML5-OGG | ... |
