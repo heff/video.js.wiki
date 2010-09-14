@@ -32,7 +32,7 @@ Please help test an update this compatibility table. The table is based on the V
 | Blackberry Curve 8900 | ... | ... |
 | "Nokia N96":http://www.nokia.co.uk/support/product-support/n96/specifications ==(Symbian S60)== | ... | ... |
 | *_Opera_* | | |
-| "Opera 10.54 (WebM)":http://labs.opera.com/ | ... | ... |
+| "Opera 10.54 (WebM)":http://labs.opera.com/ | HTML5-WEBM/OGG | ... |
 | "Opera 10.50":http://opera.com/browser/ | ... | ... |
 | "Opera 10.10-":http://www.opera.com/browser/download/?ver=10.10 | Flash | ... |
 | "Opera Mobile":http://www.opera.com/mobile/ | MP4? | Fallback image shown, video compatibility dependent on handset |
