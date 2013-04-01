@@ -1,3 +1,6 @@
+## Creating a plugin
+View the [plugin docs](https://github.com/zencoder/video-js/blob/master/docs/plugins.md).
+
 ## Adding to this page
 
 When you add a plugin to this page, have a look at how others have done so, it should be a single item, with a link to the project's source code or home page, and a short description (one line after formatting has been applied).
