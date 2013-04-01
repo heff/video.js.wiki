@@ -1,4 +1,4 @@
 Welcome to the VideoJS wiki!
 
-[[Browser & Device Compatibility]]
+<!-- [[Browser & Device Compatibility]] -->
 [[Plugins]]
