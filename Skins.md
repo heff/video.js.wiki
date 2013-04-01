@@ -1,0 +1,9 @@
+## Adding to this page
+
+When you add a skin to this page, have a look at how others have done so, it should be a single item, with a link to the project's source code or home page, and a short description (one line after formatting has been applied).
+
+If you see a plugin without a description, feel free to edit the page and add it in, any contributions are appreciated.
+
+# [Skins](#plugins)
+
+* [example-skin](http://github.com/example-org/video-js-example-skin) — Example skin listing with description to copy when adding your own plugin to this list.
