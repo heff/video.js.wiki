@@ -8,5 +8,9 @@ If you see a plugin without a description, feel free to edit the page and add it
 
 * [example-plugin](http://github.com/example-org/video-js-example-plugin) — Example plugin listing with description to copy when adding your own plugin to this list.
 
+* [videojs-errors](https://github.com/brightcove/videojs-errors): displays user-friendly error messages.
+* [videojs-thumbnails](https://github.com/brightcove/videojs-thumbnails): displays thumbnail images over the progress bar.
+* [videojs-rtc](https://github.com/brightcove/videojs-rtc): displays a [WebRTC](http://www.webrtc.org/) chat window alongside the player to be able to chat with a friend while watching a video.
+
 ---
 Thank you to Node.js for providing the [framework for this list](https://github.com/joyent/node/wiki/Modules).
