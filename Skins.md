@@ -7,3 +7,4 @@ If you see a plugin without a description, feel free to edit the page and add it
 # [Skins](#plugins)
 
 * [example-skin](http://github.com/example-org/video-js-example-skin) — Example skin listing with description to copy when adding your own plugin to this list.
+* [Moonify](http://github.com/dubcanada/moonify) - Clean and crisp Video.js skin, originally by Joachim Löfstedt and updated by dubcanada.
