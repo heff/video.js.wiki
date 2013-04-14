@@ -12,7 +12,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [example-plugin](http://github.com/example-org/video-js-example-plugin) — Example plugin listing with description to copy when adding your own plugin to this list.
 
 * [videojs-errors](https://github.com/brightcove/videojs-errors): displays user-friendly error messages.
-* [videojs-extern](https://github.com/eXon/videojs-extern): Allows you to play external videos like YouTube or Vimeo.
+* [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
 * [videojs-thumbnails](https://github.com/brightcove/videojs-thumbnails): displays thumbnail images over the progress bar.
 * [videojs-rtc](https://github.com/brightcove/videojs-rtc): displays a [WebRTC](http://www.webrtc.org/) chat window alongside the player to be able to chat with a friend while watching a video.
 * [Skins-Channel](https://github.com/pluckee/video/video-js-skins-channel): a Repo and setup for easy installation of skins 
