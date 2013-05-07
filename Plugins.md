@@ -7,7 +7,7 @@ When you add a plugin to this page, have a look at how others have done so, it s
 
 If you see a plugin without a description, feel free to edit the page and add it in, any contributions are appreciated.
 
-* [example-plugin](http://github.com/example-org/video-js-example-plugin) — Example plugin listing with description to copy when adding your own plugin to this list.
+* example-plugin-name — Example plugin listing with description to copy when adding your own plugin to this list.
 
 # [Plugins](#plugins)
 
