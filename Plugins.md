@@ -17,6 +17,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-rtc](https://github.com/brightcove/videojs-rtc): displays a [WebRTC](http://www.webrtc.org/) chat window alongside the player to be able to chat with a friend while watching a video.
 * [Skins-Channel](https://github.com/pluckee/video/video-js-skins-channel): a Repo and setup for easy installation of skins 
 * [videojs-leapmotion](https://github.com/freewizard/videojs-leapmotion): a plugin to control video playback with [Leap Motion](http://www.leapmotion.com).
-
+* [videojs-playlist](https://github.com/Belelros/videojs-playLists): a plugin to easily create a playlist of videos giving some methods to videojs and providing useful events to allow customization.
 ---
 Thank you to Node.js for providing the [framework for this list](https://github.com/joyent/node/wiki/Modules).
