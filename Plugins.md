@@ -20,5 +20,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-playlist](https://github.com/Belelros/videojs-playLists): a plugin to easily create a playlist of videos giving some methods to videojs and providing useful events to allow customization.
 * [videojs-playlist (audio)](https://github.com/tim-peterson/videojs-playlist): a plugin to designed for **audio** playlist that plays tracks continuously or by selecting them.
 * [videojs-persistvolume](https://github.com/theonion/videojs.persistvolume.js): remembers the volume last set by the user and applies it to new instances of player
+
 ---
 Thank you to Node.js for providing the [framework for this list](https://github.com/joyent/node/wiki/Modules).
