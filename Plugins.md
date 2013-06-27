@@ -19,7 +19,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-skins-channel](https://github.com/pluckee/videojs-skins-channel): Holds skins for Video.js
 * [videojs-leapmotion](https://github.com/freewizard/videojs-leapmotion): a plugin to control video playback with [Leap Motion](http://www.leapmotion.com).
 * [videojs-playlist](https://github.com/Belelros/videojs-playLists): a plugin to easily create a playlist of videos giving some methods to videojs and providing useful events to allow customization.
-* [videojs-playlist (```**<video>**``` or ```**<audio>**```)](https://github.com/tim-peterson/videojs-playlist): a plugin to designed for **video** or **audio** playlist that plays tracks continuously or by selecting them.
+* [videojs-playlist (```<video>``` or ```<audio>```)](https://github.com/tim-peterson/videojs-playlist): a plugin to designed for **video** or **audio** playlist that plays tracks continuously or by selecting them.
 * [videojs-persistvolume](https://github.com/theonion/videojs.persistvolume.js): remembers the volume last set by the user and applies it to new instances of player
 * [videojs-rotatezoom](https://github.com/xbgmsharp/videojs-rotatezoom): a plugin to easily rotate or zoom in a video
 
