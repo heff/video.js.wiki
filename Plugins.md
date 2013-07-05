@@ -23,6 +23,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-persistvolume](https://github.com/theonion/videojs.persistvolume.js): remembers the volume last set by the user and applies it to new instances of player.
 * [videojs-rotatezoom](https://github.com/xbgmsharp/videojs-rotatezoom): a plugin to easily rotate or zoom in a video.
 * [videojs-watermark](https://github.com/xbgmsharp/videojs-watermark): Display a watermark/overlay on top of the video.
+* [videojs-cuepoints](https://github.com/cladera/videojs-cuepoints): Sync actions with the media timeline.
 
 ---
 Thank you to Node.js for providing the [framework for this list](https://github.com/joyent/node/wiki/Modules).
