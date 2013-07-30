@@ -24,6 +24,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-rotatezoom](https://github.com/xbgmsharp/videojs-rotatezoom): a plugin to easily rotate or zoom in a video.
 * [videojs-watermark](https://github.com/xbgmsharp/videojs-watermark): Display a watermark/overlay on top of the video.
 * [videojs-cuepoints](https://github.com/cladera/videojs-cuepoints): Sync actions with the media timeline.
+* [videojs-resolutions](https://github.com/vidcaster/video-js-resolutions): Provides a button that dynamically switches the video stream between sources.
 
 ---
 Thank you to Node.js for providing the [framework for this list](https://github.com/joyent/node/wiki/Modules).
