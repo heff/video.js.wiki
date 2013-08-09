@@ -25,6 +25,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-watermark](https://github.com/xbgmsharp/videojs-watermark): Display a watermark/overlay on top of the video.
 * [videojs-cuepoints](https://github.com/cladera/videojs-cuepoints): Sync actions with the media timeline.
 * [videojs-resolutions](https://github.com/vidcaster/video-js-resolutions): Provides a button that dynamically switches the video stream between sources.
+* [videojs-rangeslider](https://github.com/danielcebrian/rangeslider-videojs): Create a range slider to select a region of a video in video-js.
 
 ---
 Thank you to Node.js for providing the [framework for this list](https://github.com/joyent/node/wiki/Modules).
