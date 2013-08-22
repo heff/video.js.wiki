@@ -1,6 +1,8 @@
 ## Creating a plugin
 View the [plugin docs](https://github.com/zencoder/video-js/blob/master/docs/plugins.md).
 
+If you'd like a head-start on the scaffolding for a new video.js plugin, check out the [grunt-init-videojs](https://github.com/dmlap/grunt-init-videojs) template.
+
 ## Adding to this page
 
 When you add a plugin to this page, have a look at how others have done so, it should be a single item, with a link to the project's source code or home page, and a short description (one line after formatting has been applied).
