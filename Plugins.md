@@ -24,6 +24,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-cuepoints](https://github.com/cladera/videojs-cuepoints): Sync actions with the media timeline.
 * [videojs-resolutions](https://github.com/vidcaster/video-js-resolutions): Provides a button that dynamically switches the video stream between sources.
 * [videojs-rangeslider](https://github.com/danielcebrian/rangeslider-videojs): Create a range slider to select a region of a video in video-js.
+* [videojs-ga](https://github.com/mickey/videojs-ga): Google Analytics plugin for video.js
 
 ## For Other Platforms
 * [vjs_rails gem](https://github.com/sableloki/vjs_rails.git): Rails 4 gem to implement Video.js as easy as possible
