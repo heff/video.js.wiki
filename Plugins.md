@@ -26,8 +26,9 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-rangeslider](https://github.com/danielcebrian/rangeslider-videojs): Create a range slider to select a region of a video in video-js.
 * [videojs-ga](https://github.com/mickey/videojs-ga): Google Analytics plugin for video.js
 * [videojs-relatedCarousel](https://github.com/funnyordie/videojs-relatedCarousel): Button that when clicked shows a list of images that link to urls. Envisioned as a way to show related content inside the player.
-* [videojs-ageGate](https://github.com/funnyordie/videojs-ageGate.git): Forces a user to enter a satisfactory birth date before video will play.
+* [videojs-ageGate](https://github.com/funnyordie/videojs-ageGate): Forces a user to enter a satisfactory birth date before video will play.
 * [videojs-progressTips](https://github.com/mickey/videojs-progressTips): Tooltip on hover of the progressbar with the time.
+* [videojs-imageOverlay](https://github.com/funnyordie/videojs-imageOverlay): Add an opaque, clickable overlay on a video during a specified time range.
 
 ## For Other Platforms
 * [vjs_rails gem](https://github.com/sableloki/vjs_rails.git): Rails 4 gem to implement Video.js as easy as possible
