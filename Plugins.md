@@ -29,7 +29,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-ageGate](https://github.com/funnyordie/videojs-ageGate): Forces a user to enter a satisfactory birth date before video will play.
 * [videojs-progressTips](https://github.com/mickey/videojs-progressTips): Tooltip on hover of the progressbar with the time.
 * [videojs-imageOverlay](https://github.com/funnyordie/videojs-imageOverlay): Add an opaque, clickable overlay on a video during a specified time range.
-
+* [videojs-chromeCast](https://github.com/benjipott/video.js-chromecast): Display a chromecast Button on Control Bar video.js players.
 ## For Other Platforms
 * [vjs_rails gem](https://github.com/sableloki/vjs_rails.git): Rails 4 gem to implement Video.js as easy as possible
 
