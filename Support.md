@@ -1,7 +1,7 @@
 Having problems with Video.js? Did you double check the [getting started](https://github.com/videojs/video.js/blob/release/4.2.0/docs/setup.md) guide and other [documentation](https://github.com/videojs/video.js/blob/release/4.2.0/docs/index.md)? If you still can't get things working, follow the matrix below before opening an issue.
 
 - **Is your problem specific to a plugin that uses Video.js?**
-  - If you can't reproduce the issue outside of that plugin, please open an issue with that project.
+  - If you can't reproduce the issue in Video.js outside of that plugin, please open a ticket with that project.
 
 - **Having problems installing Video.js on your website?**
   - The issue tracker is really for confirmed bugs, so if you have a question about how to use Video.js or need help getting started, you should post your question to [StackOverflow](http://stackoverflow.com/questions/tagged/video.js).
