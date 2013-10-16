@@ -32,7 +32,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-imageOverlay](https://github.com/funnyordie/videojs-imageOverlay): Add an opaque, clickable overlay on a video during a specified time range.
 * [videojs-chromeCast](https://github.com/benjipott/video.js-chromeCast): Display a chromecast Button on Control Bar video.js players.
 * [videojs-disable-progress](https://github.com/rsadwick/videojs-disable-progress): Disable / Enable progress scrubbing.  Useful for preroll advertisements where skipping the video isn't an option.
-
+* [videojs-addThis](https://github.com/brianpkelley/video-js-4-plugins/tree/master/addThis): Add a menu to the control bar to share the video/page using the addThis API (no account required)
 ## For Other Platforms
 * [vjs_rails gem](https://github.com/sableloki/vjs_rails.git): Rails 4 gem to implement Video.js as easy as possible
 
