@@ -9,6 +9,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 
 # Plugins
 
+* [videojs-soundcloud](https://github.com/LoveIsGrief/videojs-soundcloud): Allows you to play soundcloud tracks within VideoJS.
 * [videojs-errors](https://github.com/brightcove/videojs-errors): displays user-friendly error messages.
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
 * [videojs-vimeo](https://github.com/eXon/videojs-vimeo): Allows you to play Vimeo videos within VideoJS.
