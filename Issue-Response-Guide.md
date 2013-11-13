@@ -1,4 +1,4 @@
-This guide outlines a process for responding to _new_ video.js issues. The goal is to improve issue management and help people feel heard, even if a project maintainer can't immediately address their issue.
+This guide outlines a process for responding to _new_ video.js issues. The goal is to improve issue management and help people to feel heard, even if a project maintainer can't immediately address their issue.
 
 __One rule: Don't say anything negative.__ It never helps anyone.
 
