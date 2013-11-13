@@ -29,6 +29,11 @@ We have a separate process for managing pull requests.
         --> ask for the info that's needed
     else
         --> search for and reference any related issues
+        --> ping any contributors you think my be able to answer
+    if the question seems user-specific
+        --> close the issue
+
+[StackOverflow](http://stackoverflow.com/questions/tagged/video.js) is better for questions, but it's fine if they're asked in the issues. We're just more liberal about closing question issues sooner so they don't clutter the issue list. All watchers will still get emails for closed question responses.
 
 ### Case: Bug
     --> search for duplicate or related issues
