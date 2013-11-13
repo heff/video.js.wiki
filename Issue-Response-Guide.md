@@ -52,7 +52,7 @@ We have a separate process for managing pull requests.
 > What version of Video.js and any plugins used?  
 > What browsers and platforms does this occur/not occur on?  
 > Is there a link to an example online?  
-> Can a reduced test case be created? (e.g. \[a jsbin](http://jsbin.com/axedog/9/edit)
+> Can a reduced test case be created? (e.g. \[a jsbin](http://jsbin.com/axedog/9/edit))
  
         if it can be verified
             --> label `bug`
