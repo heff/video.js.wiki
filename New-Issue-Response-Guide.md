@@ -1,4 +1,4 @@
-This guide outlines a process for responding to _new_ video.js issues. The goal is to improve issue management and help people to feel heard, even if a project maintainer can't immediately address their issue.
+This guide outlines a process for responding to _new_ video.js issues. The goal is to improve issue management and help people to feel heard, even if a project maintainer can't immediately address the issue.
 
 __One rule: Don't say anything negative.__ It never helps anyone.
 
@@ -60,8 +60,8 @@ Common non-core issues include:
 > What version of Video.js and any plugins used?  
 > What browsers and platforms does this occur/not occur on?  
 > Is there a link to an example online?  
-> Can a reduced test case be created? (e.g. \[a jsbin](http://jsbin.com/axedog/9/edit))
- 
+> Can a reduced test case be created? (e.g. \[a jsbin](http://jsbin.com/axedog/9999/edit ))  
+
         if it can be verified
             --> label `bug`
             --> say "I can confirm this" (or something like it)
