@@ -4,20 +4,20 @@ Having problems with Video.js? Did you double check the [getting started](https:
   - If you can't reproduce the issue in Video.js outside of that plugin, please open a ticket with that project.
 
 - **Having problems installing Video.js on your website?**
-  - The issue tracker is really for confirmed bugs, so if you have a question about how to use Video.js or need help getting started, you should post your question to [StackOverflow](http://stackoverflow.com/questions/tagged/video.js).
+  - The issue tracker is really for confirmed bugs, so if you have a question about how to use Video.js or need help getting started, you should [post your question to StackOverflow](http://stackoverflow.com/questions/ask?tags=video.js+html5-video).
 
 - **Have an awesome feature you added (or idea for one)?**
-  - That's awesome! The goal is to keep the Video.js core as light-weight as possible, so at this point, most additional features should be a [plugin](https://github.com/videojs/video.js/blob/release/4.2.0/docs/plugins.md). If you do create a plugin, let us know so we can add it to the [list](Plugins).
+  - That's awesome! The goal is to keep the Video.js core as light-weight as possible, so at this point, most additional features should be a [plugin](https://github.com/videojs/video.js/blob/release/4.2.0/docs/plugins.md). If you do create a plugin, let us know so we can add it to [the list](Plugins).
 
 - **Find something wrong with the website?**
   - The website has it's own [repository](https://github.com/videojs/videojs.com), so please let us know there.
 
 ## No seriously, it's a bug.
-If none of the above applies to you and you believe you've found a bug in Video.js, please open a ticket. One of the most important thing you can give us to help solve the problem is a [reduced test case](http://css-tricks.com/reduced-test-cases/), so before doing anything else, try your best to create one. We have a [starter template](http://jsbin.com/axedog/9/edit) on JSBin that you can use.
+If none of the above applies to you and you believe you've found a bug in Video.js, please create a new issue for it. One of the most important things you can give us to help solve the problem is a [reduced test case](http://css-tricks.com/reduced-test-cases/), so before doing anything else, try your best to create one. We have a [starter template](http://jsbin.com/axedog/9999/edit) on JSBin that you can use.
 
-To make things easier for the people that will look into it, please use the following format.
+To make things easier for the people that will look into your issue, please use the following format.
 
-**I did X**
+**What did you do? (steps to reproduce)**
 
 Explain in detail the steps that led to finding the bug. Can you reproduce it consistently? Which browser are you using? Is there a reduced test case? Code samples are really, really helpful (especially nicely formatted ones).
 
@@ -33,20 +33,29 @@ Explain in detail the steps that led to finding the bug. Can you reproduce it co
 </script>
 ```
 
-**I expected Y to happen**
+**What happened? (actual results)**
+
+The more detail, the better. Include anything you can, including screenshots, live examples with the bug, or any error messages (don't forget about the JavaScript console).
+
+**What should have happened? (expected results)**
 
 What did you think would happen? Include specific documentation examples that support your expectation (this helps make sure the docs are right).
 
-**Z actually happened**
+**Additional Information**
 
-The more detail, the better. Include anything you can, including screenshots, live examples with the bug, or any error messages (don't forget about the JavaScript console).
+Please also answer the following questions. They may not seem relevant to your specific issue, but they will often speed up the process either way.
+
+- What version of Video.js and any plugins used?
+- What browsers and platforms does this occur/not occur on?
+- Is there a link to an example online?
+- Can a reduced test case be created? (e.g. [a jsbin](http://jsbin.com/axedog/9999/edit ))
 
 ----
 
 To make things a little easier, just copy and paste this into an issue and start editing:
 
 ```no-highlight
-**I did _______**
+**What did you do? (steps to reproduce)**
 
 Detailed description of what you did, along with a link to your reduced test case.
 
@@ -64,11 +73,19 @@ Replace the code sample below with your own.
  }
  ```
 
-**I expected _______ to happen**
+**What happened? (actual results)**
 
-Description of expected behavior.
+**What should have happened? (expected results)**
 
-**________ actually happened**
+**Video.js version (e.g. v4.3.0)**
 
-Description of what actually happened.
+**Video.js plugins used (e.g. videojs-youtube)**
+
+**Browsers + platforms where this is happening (e.g. Windows XP IE8)**
+
+**Browsers + platforms where this is _NOT_ happening (e.g. Mac Chrome 30)**
+
+**Reduced test case or online example (link)**
 ```
+
+[Create a new issue](https://github.com/videojs/video.js/issues/new)
