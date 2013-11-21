@@ -2,13 +2,23 @@ This guide outlines a process for responding to _new_ video.js issues. The goal 
 
 __One rule: Don't say anything negative.__ It never helps anyone.
 
-## What kind of issue is it?
+Related: [Tag Definitions](Issue-Tag-Guide)
+
+## Step 1: Search for duplicate issues
+
+    if a duplicate issue is found
+        --> label `duplicate`
+        --> reference the duplicate issue (e.g. "See #123")
+        --> close this issue
+
+## Step 2: What kind of issue is it?
 
 ### Case: Pull request
-We have a separate process for managing pull requests.
 
     --> say "Thank you! This will be reviewed by other contributors as soon as possible. 
         Please be sure all tests are passing in all targeted browsers (IE8+)."
+
+We have a separate process for managing pull requests.
 
 ### Case: Non-core project related
 Common non-core issues include:
@@ -20,38 +30,50 @@ Common non-core issues include:
     --> close issue
 
 ### Case: Question
-    --> label `question`
-    if you can answer the question immediately
-        --> answer it
+
+    --> search for any answered duplicate StackOverflow questions (search link below)
+    if an answered question is found
+        --> label `duplicate`
+        --> link to the answer (click "share" in the answer to get a link)
         --> close the issue
-    else if more info is needed
-        --> label `needs: more info`
-        --> ask for the info that's needed
     else
-        --> search for and reference any related issues
-        --> ping any contributors you think my be able to answer
-    if the question seems user-specific
-        --> close the issue
+        --> label `question`
+        if you can answer the question immediately
+            --> answer it
+            --> close the issue
+        else if more info is needed
+            --> label `needs: more info`
+            --> ask for the info that's needed
+        else
+            --> ping any contributors you think my be able to answer
+    
+        if the question seems user-specific
+            --> close the issue
+
+See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?q=%5Bvideo.js%5D+answers%3A1)
 
 [StackOverflow](http://stackoverflow.com/questions/tagged/video.js) is better for questions, but it's fine if they're asked in the issues. We're just more liberal about closing question issues sooner so they don't clutter the issue list. All watchers will still get emails for closed question responses.
 
 ### Case: Feature
-    --> label `feature`
+
     if it's already supported through the core or a plugin
         --> link to the docs, source code, or plugin
         --> close the issue
-    if the use case is not as clear as possible
+    else if the use case is not as clear as possible
+        --> label `needs: more info`
         --> ask for more info about the use case and examples if relevant
+    else
+        --> label `feature`
+        --> ping any contributors you think should weigh in
+        if it's covered in or related to the HTML5 video spec (link below)
+            --> link to the related part of the spec
+
+See [HTML5 Video spec](http://www.whatwg.org/specs/web-apps/current-work/multipage/the-video-element.html)
 
 ### Case: Bug
-    --> search for duplicate or related issues
-    if a duplicate issue is found
-        --> reference the duplicate issue
-        --> close this issue
-    else
-        if any of the following info is needed and missing
-            --> label `needs: more info`
-            --> ask for them to fill in any missing details from the following
+    if any of the following info is needed and missing
+        --> label `needs: more info`
+        --> ask for them to fill in any missing details from the following
 > Summary: (short yet concise)  
 > Description:  
 > What did you do? (steps to reproduce)  
@@ -62,10 +84,10 @@ Common non-core issues include:
 > Is there a link to an example online?  
 > Can a reduced test case be created? (e.g. \[a jsbin](http://jsbin.com/axedog/9999/edit ))  
 
-        if it can be verified
-            --> label `bug`
-            --> say "I can confirm this" (or something like it)
-            --> link to your own example if available
-        if there is any other relevant info
-            --> link to it, mention it
+    if it can be verified
+        --> label `bug`
+        --> say "I can confirm this" (or something like it)
+        --> link to your own example if available
+    if there is any other relevant info
+        --> link to it, mention it
 	
