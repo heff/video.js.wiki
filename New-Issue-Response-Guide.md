@@ -51,7 +51,7 @@ Common non-core issues include:
     else
         if any of the following info is needed and missing
             --> label `needs: more info`
-            --> ask for them to fill in these details
+            --> ask for them to fill in any missing details from the following
 > Summary: (short yet concise)  
 > Description:  
 > What did you do? (steps to reproduce)  
