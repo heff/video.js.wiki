@@ -4,6 +4,10 @@ a verified, reproducible, unexpected error that occurs in a specific browser, be
 ### bug
 a verified, reproducible, unexpected error that occurs in video.js operation. A [reduced test case](http://css-tricks.com/reduced-test-cases/) is desired for all bugs.
 
+### confirmed
+a bug that isn't missing information and has been confirmed by a maintainer or  
+an enhancement that has been discussed, approved, and the implementation details have been agreed upon to the point where any contributor could implement the issue as specified and feel confident that their contribution will be accepted.
+
 ### docs
 an error/fix/request involving the docs & guides
 
@@ -12,9 +16,6 @@ an issue where a previous or more complete issue covering the same topic already
 
 ### enhancement
 a request for a feature or change to video.js that does not address a bug
-
-### unclaimed
-an enhancement that is waiting to be claimed and implemented. Contributors can sort by this label to find areas where they can help out.
 
 ### needs: discussion
 an issue that needs feedback from other contributors to determine if it's an appropriate change for video.js core. It should be paired with a ping to specific contributors who should weigh in.
@@ -37,6 +38,5 @@ a bug report that is related to a plugin outside of video.js core. Can also refe
 ### question
 a question or request for help around installing or working with video.js. This often includes requests for help getting video.js to work within specific application platforms.
 
-### confirmed
-a bug that isn't missing information and has been confirmed by a maintainer or  
-an enhancement that has been discussed, approved, and the implementation details have been agreed upon to the point where any contributor could implement the issue as specified and feel confident that their contribution will be accepted.
+### unclaimed
+an enhancement that is waiting to be claimed and implemented. Contributors can sort by this label to find areas where they can help out.
