@@ -10,11 +10,11 @@ an error/fix/request involving the docs & guides
 ### duplicate
 an issue where a previous or more complete issue covering the same topic already exists. Duplicate issues can be closed immediately, and should include a link to the existing issue.
 
-### feature
-a request for an addition or change to video.js that does not address a bug
+### enhancement
+a request for a feature or change to video.js that does not address a bug
 
 ### icebox
-a feature or other change that is waiting to be claimed and implemented. This label helps keep the issue list clean by allowing us to close issues that can't be addressed immediately.
+an enhancement that is waiting to be claimed and implemented. This label helps keep the issue list clean by allowing us to close issues that can't be addressed immediately.
 
 ### needs: discussion
 an issue that needs feedback from other contributors to determine if it's an appropriate change for video.js core. It should be paired with a ping to specific contributors who should weigh in.
@@ -37,5 +37,6 @@ a bug report that is related to a plugin outside of video.js core. Can also refe
 ### question
 a question or request for help around installing or working with video.js. This often includes requests for help getting video.js to work within specific application platforms.
 
-### ready for implementation
-a feature that has been discussed, approved, and the implementation details have been agreed upon to the point where any contributor could implement the issue as specified and feel confident that their contribution will be accepted.
+### confirmed
+a bug that isn't missing information and has been confirmed by a maintainer or  
+an enhancement that has been discussed, approved, and the implementation details have been agreed upon to the point where any contributor could implement the issue as specified and feel confident that their contribution will be accepted.
