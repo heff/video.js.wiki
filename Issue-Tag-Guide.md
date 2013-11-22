@@ -13,8 +13,8 @@ an issue where a previous or more complete issue covering the same topic already
 ### enhancement
 a request for a feature or change to video.js that does not address a bug
 
-### icebox
-an enhancement that is waiting to be claimed and implemented. This label helps keep the issue list clean by allowing us to close issues that can't be addressed immediately.
+### unclaimed
+an enhancement that is waiting to be claimed and implemented. Contributors can sort by this label to find areas where they can help out.
 
 ### needs: discussion
 an issue that needs feedback from other contributors to determine if it's an appropriate change for video.js core. It should be paired with a ping to specific contributors who should weigh in.
