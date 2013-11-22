@@ -4,7 +4,7 @@ a verified, reproducible, unexpected error that occurs in a specific browser, be
 ### bug
 a verified, reproducible, unexpected error that occurs in video.js operation. A [reduced test case](http://css-tricks.com/reduced-test-cases/) is desired for all bugs.
 
-### docs + guides
+### docs
 an error/fix/request involving the docs & guides
 
 ### duplicate
