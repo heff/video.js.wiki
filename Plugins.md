@@ -9,6 +9,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 
 # Plugins
 
+* [videojs-markers](https://github.com/spchuang/videojs-markers): Add customizable markers upon progress bars
 * [videojs-soundcloud](https://github.com/LoveIsGrief/videojs-soundcloud): Allows you to play soundcloud tracks within VideoJS.
 * [videojs-errors](https://github.com/brightcove/videojs-errors): displays user-friendly error messages.
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
@@ -35,6 +36,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-disable-progress](https://github.com/rsadwick/videojs-disable-progress): Disable / Enable progress scrubbing.  Useful for preroll advertisements where skipping the video isn't an option.
 * [videojs-sharing](https://github.com/brianpkelley/video-js-4-plugins/tree/master/addThis): Add a menu to the control bar to share the video/page using the addThis API (no account required)
 * [videojs-stereopanner](https://github.com/cladera/videojs-stereopanner): Adds stereo channel panning functions
+
 
 ## For Other Platforms
 * [vjs_rails gem](https://github.com/sableloki/vjs_rails.git): Rails 4 gem to implement Video.js as easy as possible
