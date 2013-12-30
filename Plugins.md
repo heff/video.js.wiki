@@ -36,6 +36,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-disable-progress](https://github.com/rsadwick/videojs-disable-progress): Disable / Enable progress scrubbing.  Useful for preroll advertisements where skipping the video isn't an option.
 * [videojs-sharing](https://github.com/brianpkelley/video-js-4-plugins/tree/master/addThis): Add a menu to the control bar to share the video/page using the addThis API (no account required)
 * [videojs-stereopanner](https://github.com/cladera/videojs-stereopanner): Adds stereo channel panning functions
+* [videojs-akamai-analytics](https://github.com/rsadwick/videojs-akamai-analytics): Akamai Sola Analytics plugin for video.js
 
 
 ## For Other Platforms
