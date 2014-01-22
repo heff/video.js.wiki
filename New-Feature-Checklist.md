@@ -1,7 +1,7 @@
 (copy and pasted this into a feature issue or pull request)
 
 ```md
-Describe the feature/enhancement:
+Please describe the feature/enhancement (be as detailed as possible when describing the use cases behind it).
 
 Any existing documentation/specs?
 Any existing examples?
