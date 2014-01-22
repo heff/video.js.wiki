@@ -1,6 +1,11 @@
 (copy and pasted this into a feature issue or pull request)
 
 ```md
+Describe the feature/enhancement:
+
+Any existing documentation/specs?
+Any existing examples?
+
 ### To finish
 - [ ] Tests written  
 - [ ] Feature implemented  
