@@ -18,7 +18,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-thumbnails](https://github.com/brightcove/videojs-thumbnails): displays thumbnail images over the progress bar.
 * [videojs-endcard](https://github.com/theonion/videojs-endcard): Simple, customizable end card solution for VideoJS.
 * [videojs-rtc](https://github.com/brightcove/videojs-rtc): displays a [WebRTC](http://www.webrtc.org/) chat window alongside the player to be able to chat with a friend while watching a video.
-* [videojs-skins-channel](https://github.com/pluckee/videojs-skins-channel): Holds skins for Video.js
 * [videojs-leapmotion](https://github.com/freewizard/videojs-leapmotion): a plugin to control video playback with [Leap Motion](http://www.leapmotion.com).
 * [videojs-playlist](https://github.com/Belelros/videojs-playLists): easily create a playlist of videos. Gives some methods to videojs and provides useful events to allow customization.
 * [videojs-playlist (```<video>``` or ```<audio>```)](https://github.com/tim-peterson/videojs-playlist): designed for **video** or **audio** playlists. Plays tracks continuously or by selecting them.
