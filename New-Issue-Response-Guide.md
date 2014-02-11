@@ -45,8 +45,12 @@ Common non-core issues include:
             --> label `needs: more info`
             --> ask for the info that's needed
         else
-            --> ping any contributors you think my be able to answer
-    
+            --> label 'needs: addressing'
+            if you can answer it but not quickly
+                --> say 'I've read this but it's going to take more time to answer'
+            else if you need help from someone
+                --> say 'Need help with this one'
+                --> ping any contributors you think my be able to answer
         if the question seems user-specific
             --> close the issue
 
