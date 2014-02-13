@@ -136,7 +136,9 @@ See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?
 <pre>
 > ### What's next?
 
-> Thanks for the contribution! A core member will review this as soon as possible. In the mean time, please make sure any related issues have been mentioned. The following checklist can be added to the description to track the progress through the requirements.
+> Thanks for the contribution! A core member will review this as soon as possible. In the mean time, please make sure any related issues have been mentioned. 
+
+> The following checklist can be added to the pull request description to track progress through the requirements.
 
 ```
 ### To finish
