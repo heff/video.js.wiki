@@ -125,3 +125,15 @@ See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?
 > Is there a link to an example online?  
 > Can a reduced test case be created? (e.g. [a jsbin](http://jsbin.com/axedog/9999/edit) or [JSFiddle (if Flash is involved)](http://jsfiddle.net/heff/zzXfb/)) 
 ```
+
+### Feature request first response
+
+```
+> ### What's next?
+
+> Thanks for submitting a feature request! Another contributor will address this as soon as possible. In the mean time, please make sure the following details are available.
+
+- Describe the feature/enhancement (please be as detailed as possible so it's clear who, why, and how it would be used).
+- Are there any existing documentation/specs?
+- Are there any existing examples?
+```
