@@ -46,25 +46,18 @@ Common non-core issues include:
 See [HTML5 Video spec](http://www.whatwg.org/specs/web-apps/current-work/multipage/the-video-element.html)
 
 ### Case: Bug Report
-    if any of the following info is needed and missing
+    --> Respond with bug report first response (see below)
+    if any specific info is needed and missing
         --> label `needs: more info`
-        --> ask for them to fill in any missing details from the following
-> Summary: (short yet concise)  
-> Description:  
-> What did you do? (steps to reproduce)  
-> What happened? (actual results)  
-> What should have happened? (expected results)  
-> What version of Video.js and any plugins used?  
-> What browsers and platforms does this occur/not occur on?  
-> Is there a link to an example online?  
-> Can a reduced test case be created? (e.g. \[a jsbin](http://jsbin.com/axedog/9999/edit ))  
-
+        --> ask for them to fill in any missing details
     if it can be verified
         --> label `bug`
         --> say "I can confirm this" (or something like it)
         --> link to your own example if available
     if there is any other relevant info
         --> link to it, mention it
+
+[Bug report first response](#wiki-bug-report-first-response)
 
 ### Case: Question (general)
 
