@@ -97,7 +97,7 @@ See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?
 
 ## Boilerplates
 
-### Closing a Question:
+### Closing a general question:
 
 ```
 > ### Why was this closed?
@@ -108,4 +108,20 @@ See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?
 
 > Cheers!  
 > @heff
+```
+
+### Bug report first response
+
+```
+> ### What's next?
+
+> Thanks for submitting a bug report! Another contributor will address this as soon as possible. In the mean time, please make sure the following details are available.
+
+> What did you do? (steps to reproduce)  
+> What happened? (actual results)  
+> What should have happened? (expected results)  
+> What version of Video.js, and any plugins used?  
+> What browsers and platforms does this occur/not occur on?  
+> Is there a link to an example online?  
+> Can a reduced test case be created? (e.g. [a jsbin](http://jsbin.com/axedog/9999/edit) or [JSFiddle (if Flash is involved)](http://jsfiddle.net/heff/zzXfb/)) 
 ```
