@@ -1,6 +1,6 @@
 This guide outlines a process for responding to _new_ video.js issues. The goal is to improve issue management and help people to feel heard, even if a project maintainer can't immediately address the issue.
 
-__One rule: Don't say anything negative.__ It never helps anyone.
+Overall, __Don't say anything negative.__ It never helps anyone.
 
 Related: [Tag Definitions](Issue-Tag-Guide)
 
@@ -8,7 +8,7 @@ Related: [Tag Definitions](Issue-Tag-Guide)
 
     if a duplicate issue is found
         --> label `duplicate`
-        --> reference the duplicate issue (e.g. "See #123")
+        --> reference the duplicate issue (e.g. "This appears to be a duplicate. See #123")
         --> close this issue
 
 ## Step 2: What kind of issue is it?
@@ -29,36 +29,7 @@ Common non-core issues include:
     --> ask them to submit an issue on the specific project  
     --> close issue
 
-### Case: Question
-
-    --> search for any answered duplicate StackOverflow questions (search link below)
-    if an answered question is found
-        --> label `duplicate`
-        --> link to the answer (click "share" in the answer to get a link)
-        --> close the issue
-    else
-        --> label `question`
-        if you can answer the question immediately
-            --> answer it
-            --> close the issue
-        else if more info is needed
-            --> label `needs: more info`
-            --> ask for the info that's needed
-        else
-            --> label 'needs: addressing'
-            if you can answer it but not quickly
-                --> say 'I've read this but it's going to take more time to answer'
-            else if you need help from someone
-                --> say 'Need help with this one'
-                --> ping any contributors you think my be able to answer
-        if the question seems user-specific
-            --> close the issue
-
-See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?q=%5Bvideo.js%5D+answers%3A1)
-
-[StackOverflow](http://stackoverflow.com/questions/tagged/video.js) is better for questions, but it's fine if they're asked in the issues. We're just more liberal about closing question issues sooner so they don't clutter the issue list. All watchers will still get emails for closed question responses.
-
-### Case: Feature
+### Case: Feature/Enhancement Request
 
     if it's already supported through the core or a plugin
         --> link to the docs, source code, or plugin
@@ -74,7 +45,7 @@ See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?
 
 See [HTML5 Video spec](http://www.whatwg.org/specs/web-apps/current-work/multipage/the-video-element.html)
 
-### Case: Bug
+### Case: Bug Report
     if any of the following info is needed and missing
         --> label `needs: more info`
         --> ask for them to fill in any missing details from the following
@@ -94,4 +65,47 @@ See [HTML5 Video spec](http://www.whatwg.org/specs/web-apps/current-work/multipa
         --> link to your own example if available
     if there is any other relevant info
         --> link to it, mention it
-	
+
+### Case: Question (general)
+
+    --> search for any answered duplicate StackOverflow questions (search link below)
+    if an answered question is found
+        --> label `duplicate`
+        --> link to the answer (click "share" in the answer to get a link)
+        --> close the issue
+    else
+        --> label `question`
+        if you can answer the question *quickly*
+            --> answer it
+            --> close the issue
+        else if more info is needed
+            --> label `needs: more info`
+            --> ask for the info that's needed
+        else
+            --> label 'needs: addressing'
+            if you can answer it but not quickly
+                --> say 'I've read this but it's going to take more time to answer'
+            else if you need help from someone
+                --> say 'Need help with this one'
+                --> ping any contributors you think my be able to answer
+        if the question seems user-specific
+            --> close the issue
+
+See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?q=%5Bvideo.js%5D+answers%3A1)
+
+[StackOverflow](http://stackoverflow.com/questions/tagged/video.js) is better for questions, but it's fine if they're asked in the issues. We're just more liberal about closing question issues sooner so they don't clutter the issue list. All watchers will still get emails for closed question responses.
+
+## Boilerplates
+
+### Closing a Question:
+
+```
+> ### Why was this closed?
+
+> This issue was closed because it does't require any direct changes to Video.js core. The conversation can continue, but I need to close this to keep the open issue list focused on development.
+
+> This question may be better fit for [Stack Overflow](http://stackoverflow.com/questions/tagged/video.js) or IRC (#videojs), where you're most likely to get a quick response. If you do post to Stack Overflow or if a post already exists, please link to it here.
+
+> Cheers!  
+> @heff
+```
