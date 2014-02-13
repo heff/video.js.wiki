@@ -130,3 +130,20 @@ See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?
 > - Are there any existing documentation/specs?
 > - Are there any existing examples?
 ```
+
+### Pull request first response
+
+<pre>
+> ### What's next?
+
+> Thanks for the contribution! A core member will review this as soon as possible. In the mean time, please make sure any related issues have been mentioned. The following checklist can be added to the description to track the progress through the requirements.
+
+```
+### To finish
+- [ ] Change confirmed (issue # or reviewer:___)
+- [ ] Tests written  
+- [ ] Feature implemented  
+- [ ] Example created (e.g. [jsbin](http://jsbin.com/axedog/9999/edit))  
+- [ ] Docs/guides updated  
+```
+</pre>
