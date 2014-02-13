@@ -133,7 +133,7 @@ See [answered StackOverflow Video.js questions](http://stackoverflow.com/search?
 
 > Thanks for submitting a feature request! Another contributor will address this as soon as possible. In the mean time, please make sure the following details are available.
 
-- Describe the feature/enhancement (please be as detailed as possible so it's clear who, why, and how it would be used).
-- Are there any existing documentation/specs?
-- Are there any existing examples?
+> - Describe the feature/enhancement (please be as detailed as possible so it's clear who, why, and how it would be used).
+> - Are there any existing documentation/specs?
+> - Are there any existing examples?
 ```
