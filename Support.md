@@ -1,4 +1,4 @@
-Having problems with Video.js? Did you double check the [getting started](https://github.com/videojs/video.js/blob/release/4.2.0/docs/setup.md) guide and other [documentation](https://github.com/videojs/video.js/blob/release/4.2.0/docs/index.md)? If you still can't get things working, follow the matrix below before opening an issue.
+Having problems with Video.js? Did you double check the [getting started](https://github.com/videojs/video.js/blob/stable/docs/guides/setup.md) guide and other [documentation](https://github.com/videojs/video.js/blob/stable/docs/index.md)? If you still can't get things working, follow the matrix below before opening an issue.
 
 - **Is your problem specific to a plugin that uses Video.js?**
   - If you can't reproduce the issue in Video.js outside of that plugin, please open a ticket with that project.
@@ -7,7 +7,7 @@ Having problems with Video.js? Did you double check the [getting started](https:
   - The issue tracker is really for confirmed bugs, so if you have a question about how to use Video.js or need help getting started, you should [post your question to StackOverflow](http://stackoverflow.com/questions/ask?tags=video.js+html5-video).
 
 - **Have an awesome feature you added (or idea for one)?**
-  - That's awesome! The goal is to keep the Video.js core as light-weight as possible, so at this point, most additional features should be a [plugin](https://github.com/videojs/video.js/blob/release/4.2.0/docs/plugins.md). If you do create a plugin, let us know so we can add it to [the list](Plugins).
+  - That's awesome! The goal is to keep the Video.js core as light-weight as possible, so at this point, most additional features should be a [plugin](https://github.com/videojs/video.js/blob/stable/docs/guides/plugins.md). If you do create a plugin, let us know so we can add it to [the list](Plugins).
 
 - **Find something wrong with the website?**
   - The website has it's own [repository](https://github.com/videojs/videojs.com), so please let us know there.
