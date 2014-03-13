@@ -14,6 +14,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-youtube-videowall](https://github.com/several27/videojs-youtube-videowall): Display video wall of  related youtube videos after the video finishes. Require videojs-youtube.
 * [videojs-thumbnails](https://github.com/brightcove/videojs-thumbnails): displays thumbnail images over the progress bar.
 * [videojs-endcard](https://github.com/theonion/videojs-endcard): Simple, customizable end card solution for VideoJS.
+* [videojs-vast](https://github.com/theonion/videojs-vast-plugin): A VideoJS plugin to play pre-roll videos from a VAST feed.
 * [videojs-rtc](https://github.com/brightcove/videojs-rtc): displays a [WebRTC](http://www.webrtc.org/) chat window alongside the player to be able to chat with a friend while watching a video.
 * [videojs-leapmotion](https://github.com/freewizard/videojs-leapmotion): a plugin to control video playback with [Leap Motion](http://www.leapmotion.com).
 * [videojs-playlist](https://github.com/Belelros/videojs-playLists): easily create a playlist of videos. Gives some methods to videojs and provides useful events to allow customization.
