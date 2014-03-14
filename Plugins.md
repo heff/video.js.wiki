@@ -35,6 +35,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-sharing](https://github.com/brianpkelley/video-js-4-plugins/tree/master/addThis): Add a menu to the control bar to share the video/page using the addThis API (no account required)
 * [videojs-stereopanner](https://github.com/cladera/videojs-stereopanner): Adds stereo channel panning functions
 * [videojs-akamai-analytics](https://github.com/rsadwick/videojs-akamai-analytics): Akamai Sola Analytics plugin for video.js
+* [videojs-comscore](https://github.com/brandonaaskov/videojs-comscore): Reports to comScore using their latest Streaming Tag SDK
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
