@@ -36,12 +36,14 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-stereopanner](https://github.com/cladera/videojs-stereopanner): Adds stereo channel panning functions
 * [videojs-akamai-analytics](https://github.com/rsadwick/videojs-akamai-analytics): Akamai Sola Analytics plugin for video.js
 * [videojs-comscore](https://github.com/brandonaaskov/videojs-comscore): Reports to comScore using their latest Streaming Tag SDK
+* [videojs-vr](https://github.com/slawrence/videojs-vr): Project video onto different geometric shapes (Sphere, Cube, Cylinder) and view in 3d with optional Oculus Rift support
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
 * [videojs-vimeo](https://github.com/eXon/videojs-vimeo): Allows you to play Vimeo videos within VideoJS.
 * [videojs-dailymotion](https://github.com/benjipott/video.js-dailymotion): Allows you to play Dailymotion videos within VideoJS.
 * [videojs-soundcloud](https://github.com/LoveIsGrief/videojs-soundcloud): Allows you to play soundcloud tracks within VideoJS.
+
 
 ## For Other Platforms
 * [vjs_rails gem](https://github.com/sableloki/vjs_rails.git): Rails 4 gem to implement Video.js as easy as possible
