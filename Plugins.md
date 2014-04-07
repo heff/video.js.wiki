@@ -37,6 +37,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-akamai-analytics](https://github.com/rsadwick/videojs-akamai-analytics): Akamai Sola Analytics plugin for video.js
 * [videojs-comscore](https://github.com/brandonaaskov/videojs-comscore): Reports to comScore using their latest Streaming Tag SDK
 * [videojs-vr](https://github.com/slawrence/videojs-vr): Project video onto different geometric shapes (Sphere, Cube, Cylinder) and view in 3d with optional Oculus Rift support
+* [video-speed](https://github.com/nicetip/videojs-speed): Adds customizable video-speed control
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
