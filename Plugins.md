@@ -39,6 +39,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-vr](https://github.com/slawrence/videojs-vr): Project video onto different geometric shapes (Sphere, Cube, Cylinder) and view in 3d with optional Oculus Rift support
 * [video-speed](https://github.com/nicetip/videojs-speed): Adds customizable video-speed control
 * [OpenVideoAnnotation](https://github.com/CtrHellenicStudies/OpenVideoAnnotation) - plugin to create annotations in video-js using annotator. Project in: [openvideoannotation.org](http://openvideoannotation.org/)
+* [videojs-overlay](https://github.com/brightcove/videojs-overlay): display simple HTML overlays during video playback.
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
