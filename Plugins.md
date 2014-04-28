@@ -48,6 +48,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 
 
 ## For Other Platforms
-* [vjs_rails gem](https://github.com/sableloki/vjs_rails.git): Rails 4 gem to implement Video.js as easy as possible
+* [videojs_rails gem](https://github.com/seanbehan/videojs_rails): Rails 3+ gem to help with using Video.js with the Asset Pipeline.
 
 ------
