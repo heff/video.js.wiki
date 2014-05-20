@@ -48,7 +48,8 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-soundcloud](https://github.com/LoveIsGrief/videojs-soundcloud): Allows you to play soundcloud tracks within VideoJS.
 
 
-## For Other Platforms
+## For Other Platforms and Frameworks
 * [videojs_rails gem](https://github.com/seanbehan/videojs_rails): Rails 3+ gem to help with using Video.js with the Asset Pipeline.
+* [polymer-videojs](https://github.com/addyosmani/video-js): A video.js element for the [Polymer web components framework](http://www.polymer-project.org)
 
 ------
