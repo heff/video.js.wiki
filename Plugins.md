@@ -41,6 +41,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [OpenVideoAnnotation](https://github.com/CtrHellenicStudies/OpenVideoAnnotation) - plugin to create annotations in video-js using annotator. Project in: [openvideoannotation.org](http://openvideoannotation.org/)
 * [videojs-overlay](https://github.com/brightcove/videojs-overlay): display simple HTML overlays during video playback.
 * [videojs-logobrand](https://github.com/Mewte/videojs-logobrand): Add a logo/brand image to the player that appears/disappears with the controls.
+* [videojs-seek](https://github.com/aervans/videojs-seek): Seeks to a specific time point specified by a query string parameter.
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
