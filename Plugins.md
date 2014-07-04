@@ -9,6 +9,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 
 # Plugins
 
+* [videojs-brightcoveAnyaltics](https://github.com/space87/videojs-BrightCove-tracking): Allow tracking of views/impressions & engagement data in videojs for Brightcove videos
 * [videojs-markers](https://github.com/spchuang/videojs-markers): Add customizable markers upon progress bars
 * [videojs-errors](https://github.com/brightcove/videojs-errors): displays user-friendly error messages.
 * [videojs-youtube-videowall](https://github.com/several27/videojs-youtube-videowall): Display video wall of  related youtube videos after the video finishes. Require videojs-youtube.
