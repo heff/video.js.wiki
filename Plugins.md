@@ -9,6 +9,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 
 # Plugins
 
+* [videojs-ima](https://github.com/googleads/videojs-ima): Easily integrate the Google IMA SDK into Video.js to enable advertising on your video content.
 * [videojs-brightcoveAnyaltics](https://github.com/space87/videojs-BrightCove-tracking): Allow tracking of views/impressions & engagement data in videojs for Brightcove videos
 * [videojs-markers](https://github.com/spchuang/videojs-markers): Add customizable markers upon progress bars
 * [videojs-errors](https://github.com/brightcove/videojs-errors): displays user-friendly error messages.
