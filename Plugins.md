@@ -46,6 +46,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-seek](https://github.com/aervans/videojs-seek): Seeks to a specific time point specified by a query string parameter.
 * [videojs-preroll](https://github.com/dirkjanm/videojs-preroll): Simple preroll plugin that displays an advertisement before the main video
 * [videojs-framebyframe](https://github.com/erasche/videojs-framebyframe): Adds buttons for stepping through a video frame by frame
+* [videojs-loopbutton](https://github.com/CharlotteDunois/videojs-loopbutton): Adds a loop button to the player
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
