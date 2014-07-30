@@ -31,6 +31,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-relatedCarousel](https://github.com/funnyordie/videojs-relatedCarousel): Button that when clicked shows a list of images that link to urls. Envisioned as a way to show related content inside the player.
 * [videojs-ageGate](https://github.com/funnyordie/videojs-ageGate): Forces a user to enter a satisfactory birth date before video will play.
 * [videojs-progressTips](https://github.com/mickey/videojs-progressTips): Tooltip on hover of the progressbar with the time.
+* [videojs-logobrand](https://github.com/Mewte/videojs-logobrand): Add a logo/brand image to the player that appears/disappears with the controls. (also useful as a basic plugin template for learning how Video.JS plugins work.
 * [videojs-imageOverlay](https://github.com/funnyordie/videojs-imageOverlay): Add an opaque, clickable overlay on a video during a specified time range.
 * [videojs-chromeCast](https://github.com/benjipott/video.js-chromeCast): Display a chromecast Button on Control Bar video.js players.
 * [videojs-disable-progress](https://github.com/rsadwick/videojs-disable-progress): Disable / Enable progress scrubbing.  Useful for preroll advertisements where skipping the video isn't an option.
@@ -42,7 +43,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [video-speed](https://github.com/nicetip/videojs-speed): Adds customizable video-speed control
 * [OpenVideoAnnotation](https://github.com/CtrHellenicStudies/OpenVideoAnnotation) - plugin to create annotations in video-js using annotator. Project in: [openvideoannotation.org](http://openvideoannotation.org/)
 * [videojs-overlay](https://github.com/brightcove/videojs-overlay): display simple HTML overlays during video playback.
-* [videojs-logobrand](https://github.com/Mewte/videojs-logobrand): Add a logo/brand image to the player that appears/disappears with the controls.
 * [videojs-seek](https://github.com/aervans/videojs-seek): Seeks to a specific time point specified by a query string parameter.
 * [videojs-preroll](https://github.com/dirkjanm/videojs-preroll): Simple preroll plugin that displays an advertisement before the main video
 * [videojs-framebyframe](https://github.com/erasche/videojs-framebyframe): Adds buttons for stepping through a video frame by frame
