@@ -54,6 +54,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-vimeo](https://github.com/eXon/videojs-vimeo): Allows you to play Vimeo videos within VideoJS.
 * [videojs-dailymotion](https://github.com/benjipott/video.js-dailymotion): Allows you to play Dailymotion videos within VideoJS.
 * [videojs-soundcloud](https://github.com/LoveIsGrief/videojs-soundcloud): Allows you to play soundcloud tracks within VideoJS.
+* [videojs-hotkeys](https://github.com/ctd1500/videojs-hotkeys): A plugin for Video.js that enables keyboard hotkeys when the player has focus.
 
 
 ## For Other Platforms and Frameworks
