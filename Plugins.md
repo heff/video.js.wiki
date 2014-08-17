@@ -48,6 +48,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-framebyframe](https://github.com/erasche/videojs-framebyframe): Adds buttons for stepping through a video frame by frame
 * [videojs-loopbutton](https://github.com/CharlotteDunois/videojs-loopbutton): Adds a loop button to the player
 * [videojs-ABdm](https://github.com/Catofes/videojsABdm): Use CommentCoreLibrary to show comments (whic is called as DanMu) during playing. 
+* [videojs-ass](https://github.com/SunnyLi/videojs-ass): Adds Advanced SubStation Alpha subtitles support.
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
