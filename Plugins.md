@@ -8,7 +8,7 @@ When you add a plugin to this page, have a look at how others have done so, it s
 If you see a plugin without a description, feel free to edit the page and add it in, any contributions are appreciated.
 
 # Plugins
-* [videojs-HDtoggle](https://github.com/Hussnain1/Video.js-HD-Toggle-Plugin): HD button which toggles between HD and non-HD source. 
+* [videojs-HDtoggle](https://github.com/Hussnain1/Video.js-HD-Toggle-Plugin): HD button which toggles between HD and non-HD source.
 * [videojs-ima](https://github.com/googleads/videojs-ima): Easily integrate the Google IMA SDK into Video.js to enable advertising on your video content.
 * [videojs-brightcoveAnyaltics](https://github.com/space87/videojs-BrightCove-tracking): Allow tracking of views/impressions & engagement data in videojs for Brightcove videos
 * [videojs-markers](https://github.com/spchuang/videojs-markers): Add customizable markers upon progress bars
