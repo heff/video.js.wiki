@@ -86,6 +86,6 @@ Replace the code sample below with your own.
 **Browsers + platforms where this is _NOT_ happening (e.g. Mac Chrome 30)**
 
 **Reduced test case or online example (link)**
-```
+
 
 [Create a new issue](https://github.com/videojs/video.js/issues/new)
