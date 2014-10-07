@@ -9,6 +9,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 
 # Plugins
 * [videojs-HDtoggle](https://github.com/Hussnain1/Video.js-HD-Toggle-Plugin): HD button which toggles between HD and non-HD source.
+* [videojs-hotkeys](https://github.com/ctd1500/videojs-hotkeys): A plugin for Video.js that enables keyboard hotkeys when the player has focus.
 * [videojs-ima](https://github.com/googleads/videojs-ima): Easily integrate the Google IMA SDK into Video.js to enable advertising on your video content.
 * [videojs-brightcoveAnyaltics](https://github.com/space87/videojs-BrightCove-tracking): Allow tracking of views/impressions & engagement data in videojs for Brightcove videos
 * [videojs-markers](https://github.com/spchuang/videojs-markers): Add customizable markers upon progress bars
@@ -55,7 +56,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-vimeo](https://github.com/eXon/videojs-vimeo): Allows you to play Vimeo videos within VideoJS.
 * [videojs-dailymotion](https://github.com/benjipott/video.js-dailymotion): Allows you to play Dailymotion videos within VideoJS.
 * [videojs-soundcloud](https://github.com/LoveIsGrief/videojs-soundcloud): Allows you to play soundcloud tracks within VideoJS.
-* [videojs-hotkeys](https://github.com/ctd1500/videojs-hotkeys): A plugin for Video.js that enables keyboard hotkeys when the player has focus.
 * [videojs-wavesurfer](https://github.com/collab-project/videojs-wavesurfer): Adds a navigable waveform for audio files, using the excellent wavesurfer.js library.
 
 
