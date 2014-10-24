@@ -51,6 +51,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-ABdm](https://github.com/Catofes/videojsABdm): Use CommentCoreLibrary to show comments (whic is called as DanMu) during playing. 
 * [videojs-ass](https://github.com/SunnyLi/videojs-ass): Adds Advanced SubStation Alpha subtitles support.
 * [videojs-transcript](https://github.com/walsh9/videojs-transcript): Display an interactive transcript from caption or subtitle tracks.
+* [videojs-autoplay-toggle](https://github.com/theonion/videojs-autoplay-toggle): adds an autoplay toggle which will persist to cookies or localstorage.
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
