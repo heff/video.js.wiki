@@ -52,6 +52,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-ass](https://github.com/SunnyLi/videojs-ass): Adds Advanced SubStation Alpha subtitles support.
 * [videojs-transcript](https://github.com/walsh9/videojs-transcript): Display an interactive transcript from caption or subtitle tracks.
 * [videojs-autoplay-toggle](https://github.com/theonion/videojs-autoplay-toggle): adds an autoplay toggle which will persist to cookies or localstorage.
+* [videojs-offset](https://github.com/cladera/videojs-offset): Allows you to play a segment of the video.
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
@@ -59,7 +60,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-dailymotion](https://github.com/benjipott/video.js-dailymotion): Allows you to play Dailymotion videos within VideoJS.
 * [videojs-soundcloud](https://github.com/LoveIsGrief/videojs-soundcloud): Allows you to play soundcloud tracks within VideoJS.
 * [videojs-wavesurfer](https://github.com/collab-project/videojs-wavesurfer): Adds a navigable waveform for audio files, using the excellent wavesurfer.js library.
-* [videojs-offset](https://github.com/cladera/videojs-offset): Allows you to play a segment of the video.
 
 
 ## For Other Platforms and Frameworks
