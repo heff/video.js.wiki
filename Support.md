@@ -3,8 +3,15 @@ Having problems with Video.js? Did you double check the [getting started](https:
 - **Is your problem specific to a plugin that uses Video.js?**
   - If you can't reproduce the issue in Video.js outside of that plugin, please open a ticket with that project.
 
-- **Having problems installing Video.js on your website?**
-  - The issue tracker is really for confirmed bugs, so if you have a question about how to use Video.js or need help getting started, you should [post your question to StackOverflow](http://stackoverflow.com/questions/ask?tags=video.js+html5-video).
+- **Having problems installing or using Video.js on your website?**
+  - The issue tracker is really for confirmed bugs, so if you have a question about how to use Video.js or need help getting started, you should [post your question to Stack Overflow](http://stackoverflow.com/questions/ask?tags=video.js+html5-video). Follow these tips to use Stack Overflow effectively:
+    - Search first to see if the question has been answered. Also see the [questions with most votes](http://stackoverflow.com/questions/tagged/video.js?sort=votes&pageSize=50). If you find a question that appears similar but is not the same, that's good information too &mdash; include it in the question and explain the distinction.
+    - Ask a well written question following [Stack Overflow's guidelines](http://stackoverflow.com/help/how-to-ask).
+    - Adhere to Stack Overflow's Q&A format. It is not a forum, and a question posted as an answer or comment on another question is unlikely to get a response.
+    - Use the `video.js` tag. Add other tags where relevant.
+    - Mention the version of video.js and any plugins you are using.
+    - Include your code and what you've tried. Providing a simple test case on e.g. [jsbin](http://jsbin.com) is very helpful.
+    - Use Stack Overflow's voting system. Up voting and accepting good answers helps others find solutions. Down voting bad answers helps others avoid them.
 
 - **Have an awesome feature you added (or idea for one)?**
   - That's awesome! The goal is to keep the Video.js core as light-weight as possible, so at this point, most additional features should be a [plugin](https://github.com/videojs/video.js/blob/stable/docs/guides/plugins.md). If you do create a plugin, let us know so we can add it to [the list](Plugins).
