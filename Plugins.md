@@ -53,6 +53,7 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-transcript](https://github.com/walsh9/videojs-transcript): Display an interactive transcript from caption or subtitle tracks.
 * [videojs-autoplay-toggle](https://github.com/theonion/videojs-autoplay-toggle): adds an autoplay toggle which will persist to cookies or localstorage.
 * [videojs-offset](https://github.com/cladera/videojs-offset): Allows you to play a segment of the video.
+* [videojs-youtube-progress](https://github.com/mente/videojs-youtube-progress): Preserve progress seeker when control bar is hidden.
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
