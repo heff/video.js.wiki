@@ -8,6 +8,12 @@ When you add a plugin to this page, have a look at how others have done so, it s
 If you see a plugin without a description, feel free to edit the page and add it in, any contributions are appreciated.
 
 # Plugins
+### Contrib Plugins
+Larger projects covering common but optional extensions of the player. (See the [django definition](http://jacobian.org/writing/what-is-django-contrib/))
+* [videojs-contrib-hls](https://github.com/videojs/videojs-contrib-hls): Add HTTP Live Streaming (HLS) support in desktop browsers (via Flash)
+* [videojs-contrib-ads](https://github.com/videojs/videojs-contrib-ads): Provides common functionality needed by video advertisement libraries working with video.js
+
+### Community Plugins
 * [videojs-HDtoggle](https://github.com/Hussnain1/Video.js-HD-Toggle-Plugin): HD button which toggles between HD and non-HD source.
 * [videojs-hotkeys](https://github.com/ctd1500/videojs-hotkeys): A plugin for Video.js that enables keyboard hotkeys when the player has focus.
 * [videojs-ima](https://github.com/googleads/videojs-ima): Easily integrate the Google IMA SDK into Video.js to enable advertising on your video content.
@@ -62,7 +68,6 @@ If you see a plugin without a description, feel free to edit the page and add it
 * [videojs-soundcloud](https://github.com/LoveIsGrief/videojs-soundcloud): Allows you to play soundcloud tracks within VideoJS.
 * [videojs-wavesurfer](https://github.com/collab-project/videojs-wavesurfer): Adds a navigable waveform for audio files, using the excellent wavesurfer.js library.
 * [videojs-dashjs](https://github.com/Dash-Industry-Forum/dash.js/tree/v1.2.0/contrib/videojs): Loads dash.js as a tech to support MPEG-DASH videos.
-* [videojs-contrib-hls](https://github.com/videojs/videojs-contrib-hls): Add HLS support in desktop browsers (via Flash)
 
 ## For Other Platforms and Frameworks
 * [videojs_rails gem](https://github.com/seanbehan/videojs_rails): Rails 3+ gem to help with using Video.js with the Asset Pipeline.
