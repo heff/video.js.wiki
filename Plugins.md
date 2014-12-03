@@ -17,7 +17,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-HDtoggle](https://github.com/Hussnain1/Video.js-HD-Toggle-Plugin): HD button which toggles between HD and non-HD source.
 * [videojs-hotkeys](https://github.com/ctd1500/videojs-hotkeys): A plugin for Video.js that enables keyboard hotkeys when the player has focus.
 * [videojs-ima](https://github.com/googleads/videojs-ima): Easily integrate the Google IMA SDK into Video.js to enable advertising on your video content.
-* [videojs-brightcoveAnyaltics](https://github.com/space87/videojs-BrightCove-tracking): Allow tracking of views/impressions & engagement data in videojs for Brightcove videos
+* [videojs-brightcoveAnalytics](https://github.com/space87/videojs-BrightCove-tracking): Allow tracking of views/impressions & engagement data in videojs for Brightcove videos
 * [videojs-markers](https://github.com/spchuang/videojs-markers): Add customizable markers upon progress bars
 * [videojs-errors](https://github.com/brightcove/videojs-errors): displays user-friendly error messages.
 * [videojs-youtube-videowall](https://github.com/several27/videojs-youtube-videowall): Display video wall of  related youtube videos after the video finishes. Require videojs-youtube.
