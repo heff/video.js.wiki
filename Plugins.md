@@ -19,6 +19,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-ima](https://github.com/googleads/videojs-ima): Easily integrate the Google IMA SDK into Video.js to enable advertising on your video content.
 * [videojs-brightcoveAnalytics](https://github.com/space87/videojs-BrightCove-tracking): Allow tracking of views/impressions & engagement data in videojs for Brightcove videos
 * [videojs-markers](https://github.com/spchuang/videojs-markers): Add customizable markers upon progress bars
+* [videojs-caption](https://github.com/spchuang/videojs-caption): Have the most flexibility and power for displaying caption videojs
 * [videojs-errors](https://github.com/brightcove/videojs-errors): displays user-friendly error messages.
 * [videojs-youtube-videowall](https://github.com/several27/videojs-youtube-videowall): Display video wall of  related youtube videos after the video finishes. Require videojs-youtube.
 * [videojs-thumbnails](https://github.com/brightcove/videojs-thumbnails): displays thumbnail images over the progress bar.
