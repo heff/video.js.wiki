@@ -61,6 +61,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-autoplay-toggle](https://github.com/theonion/videojs-autoplay-toggle): adds an autoplay toggle which will persist to cookies or localstorage.
 * [videojs-offset](https://github.com/cladera/videojs-offset): Allows you to play a segment of the video.
 * [videojs-youtube-progress](https://github.com/mente/videojs-youtube-progress): Preserve progress seeker when control bar is hidden.
+* [projectorjs](https://github.com/FbF/projectorjs): A small no-dependencies JavaScript library that enables the display of overlays on native HTML5 video elements, or (optionally) video elements powered by videojs.
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
@@ -70,7 +71,6 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-wavesurfer](https://github.com/collab-project/videojs-wavesurfer): Adds a navigable waveform for audio files, using the excellent wavesurfer.js library.
 * [videojs-dashjs](https://github.com/Dash-Industry-Forum/dash.js/tree/v1.2.0/contrib/videojs): Loads dash.js as a tech to support MPEG-DASH videos.
 * [videojs-silverlight](https://github.com/Afterster/videojs-silverlight): WMV, WMA, MP4 and MP3 stream support through Silverlight.
-* [projectorjs](https://github.com/FbF/projectorjs): A small no-dependencies JavaScript library that enables the display of overlays on native HTML5 video elements, or (optionally) video elements powered by videojs.
 
 ## For Other Platforms and Frameworks
 * [videojs_rails gem](https://github.com/seanbehan/videojs_rails): Rails 3+ gem to help with using Video.js with the Asset Pipeline.
