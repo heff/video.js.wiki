@@ -71,6 +71,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-wavesurfer](https://github.com/collab-project/videojs-wavesurfer): Adds a navigable waveform for audio files, using the excellent wavesurfer.js library.
 * [videojs-dashjs](https://github.com/Dash-Industry-Forum/dash.js/tree/v1.2.0/contrib/videojs): Loads dash.js as a tech to support MPEG-DASH videos.
 * [videojs-silverlight](https://github.com/Afterster/videojs-silverlight): WMV, WMA, MP4, MP3, WAV and FLAC stream support through Silverlight.
+* [videojs-vlc](https://github.com/Afterster/videojs-vlc): play all media through VLC plug-in within video.js.
 
 ## For Other Platforms and Frameworks
 * [videojs_rails gem](https://github.com/seanbehan/videojs_rails): Rails 3+ gem to help with using Video.js with the Asset Pipeline.
