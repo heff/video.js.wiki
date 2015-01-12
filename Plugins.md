@@ -62,6 +62,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-offset](https://github.com/cladera/videojs-offset): Allows you to play a segment of the video.
 * [videojs-youtube-progress](https://github.com/mente/videojs-youtube-progress): Preserve progress seeker when control bar is hidden.
 * [projectorjs](https://github.com/FbF/projectorjs): A small no-dependencies JavaScript library that enables the display of overlays on native HTML5 video elements, or (optionally) video elements powered by videojs.
+* [videojs-record](https://github.com/collab-project/videojs-record): A video.js plugin for recording audio/video files.
 
 ## Playback Techs (support media from different sources)
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
