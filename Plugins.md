@@ -14,6 +14,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-contrib-ads](https://github.com/videojs/videojs-contrib-ads): Provides common functionality needed by video advertisement libraries working with video.js
 
 ### Community Plugins
+* [videojs-Background](https://github.com/matthojo/videojs-Background): A plugin that allows for videos to be displayed as a full background to any element.
 * [videojs-HDtoggle](https://github.com/Hussnain1/Video.js-HD-Toggle-Plugin): HD button which toggles between HD and non-HD source.
 * [videojs-hotkeys](https://github.com/ctd1500/videojs-hotkeys): A plugin for Video.js that enables keyboard hotkeys when the player has focus.
 * [videojs-ima](https://github.com/googleads/videojs-ima): Easily integrate the Google IMA SDK into Video.js to enable advertising on your video content.
