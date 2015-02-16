@@ -17,7 +17,7 @@ Having problems with Video.js? Did you double check the [getting started](https:
   - That's awesome! The goal is to keep the Video.js core as light-weight as possible, so at this point, most additional features should be a [plugin](https://github.com/videojs/video.js/blob/stable/docs/guides/plugins.md). If you do create a plugin, let us know so we can add it to [the list](Plugins).
 
 - **Find something wrong with the website?**
-  - The website has it's own [repository](https://github.com/videojs/videojs.com), so please let us know there.
+  - The website has its own [repository](https://github.com/videojs/videojs.com), so please let us know there.
 
 ## No seriously, it's a bug.
 If none of the above applies to you and you believe you've found a bug in Video.js, please create a new issue for it. One of the most important things you can give us to help solve the problem is a [reduced test case](http://css-tricks.com/reduced-test-cases/), so before doing anything else, try your best to create one. We have a [starter template](http://jsbin.com/axedog/9999/edit) on JSBin that you can use.
