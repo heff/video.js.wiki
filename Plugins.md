@@ -8,12 +8,12 @@ When you add a plugin to this page, have a look at how others have done so, it s
 If you see a plugin without a description, feel free to edit the page and add it in, any contributions are appreciated.
 
 # Plugins
-### Contrib Plugins
+#### Contrib Plugins
 Larger projects covering common but optional extensions of the player. (See the [django definition](http://jacobian.org/writing/what-is-django-contrib/))
 * [videojs-contrib-hls](https://github.com/videojs/videojs-contrib-hls): Add HTTP Live Streaming (HLS) support in desktop browsers (via Flash)
 * [videojs-contrib-ads](https://github.com/videojs/videojs-contrib-ads): Provides common functionality needed by video advertisement libraries working with video.js
 
-### Community Plugins
+#### Community Plugins
 * [videojs-Background](https://github.com/matthojo/videojs-Background): A plugin that allows for videos to be displayed as a full background to any element.
 * [videojs-HDtoggle](https://github.com/Hussnain1/Video.js-HD-Toggle-Plugin): HD button which toggles between HD and non-HD source.
 * [videojs-hotkeys](https://github.com/ctd1500/videojs-hotkeys): A plugin for Video.js that enables keyboard hotkeys when the player has focus.
