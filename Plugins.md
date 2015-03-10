@@ -70,7 +70,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-vimeo](https://github.com/eXon/videojs-vimeo): Allows you to play Vimeo videos within VideoJS.
 * [videojs-dailymotion](https://github.com/benjipott/video.js-dailymotion): Allows you to play Dailymotion videos within VideoJS.
 * [videojs-soundcloud](https://github.com/LoveIsGrief/videojs-soundcloud): Allows you to play soundcloud tracks within VideoJS.
-* [videojs-wavesurfer](https://github.com/collab-project/videojs-wavesurfer): Adds a navigable waveform for audio files, using the excellent wavesurfer.js library.
+* [videojs-wavesurfer](https://github.com/collab-project/videojs-wavesurfer): Adds a interactive waveform for audio files.
 * [videojs-dashjs](https://github.com/Dash-Industry-Forum/dash.js/tree/v1.2.0/contrib/videojs): Loads dash.js as a tech to support MPEG-DASH videos.
 * [videojs-silverlight](https://github.com/Afterster/videojs-silverlight): Allows you to play WMV, WMA, MP4, MP3, WAV and FLAC medias through Silverlight within Video.js.
 * [videojs-vlc](https://github.com/Afterster/videojs-vlc): Allows you to play all media through VLC web plug-in within Video.js.
