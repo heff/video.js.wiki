@@ -3,3 +3,4 @@ Welcome to the Video.js wiki!
 <!-- [[Browser & Device Compatibility]] -->
 [[Plugins]]
 [[Skins]]
+[[5.0 Change Details]]
