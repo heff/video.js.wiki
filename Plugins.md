@@ -63,7 +63,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-offset](https://github.com/cladera/videojs-offset): Allows you to play a segment of the video.
 * [videojs-youtube-progress](https://github.com/mente/videojs-youtube-progress): Preserve progress seeker when control bar is hidden.
 * [projectorjs](https://github.com/FbF/projectorjs): A small no-dependencies JavaScript library that enables the display of overlays on native HTML5 video elements, or (optionally) video elements powered by videojs.
-* [videojs-record](https://github.com/collab-project/videojs-record): A video.js plugin for recording audio/video files.
+* [videojs-record](https://github.com/collab-project/videojs-record): A video.js plugin for recording audio/video/image files.
 
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/mangui/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
@@ -71,7 +71,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-vimeo](https://github.com/eXon/videojs-vimeo): Allows you to play Vimeo videos within VideoJS.
 * [videojs-dailymotion](https://github.com/benjipott/video.js-dailymotion): Allows you to play Dailymotion videos within VideoJS.
 * [videojs-soundcloud](https://github.com/LoveIsGrief/videojs-soundcloud): Allows you to play soundcloud tracks within VideoJS.
-* [videojs-wavesurfer](https://github.com/collab-project/videojs-wavesurfer): Adds a interactive waveform for audio files.
+* [videojs-wavesurfer](https://github.com/collab-project/videojs-wavesurfer): Adds a interactive waveform for audio and video files.
 * [videojs-dashjs](https://github.com/Dash-Industry-Forum/dash.js/tree/v1.2.0/contrib/videojs): Loads dash.js as a tech to support MPEG-DASH videos.
 * [videojs-silverlight](https://github.com/Afterster/videojs-silverlight): Allows you to play WMV, WMA, MP4, MP3, WAV and FLAC medias through Silverlight within Video.js.
 * [videojs-vlc](https://github.com/Afterster/videojs-vlc): Allows you to play all media through VLC web plug-in within Video.js.
