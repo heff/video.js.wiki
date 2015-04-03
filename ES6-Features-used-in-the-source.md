@@ -13,3 +13,15 @@ In the source code for Video.js we use ES6 -- new syntax features of the JavaScr
 > Block-scoped binding constructs. let is the new var. const is single-assignment. Static restrictions prevent use before assignment ([babeljs.io](http://babeljs.io/docs/learn-es6/#let-const))
 
 ### Destructuring
+
+> Destructuring allows binding using pattern matching, with support for matching arrays and objects. Destructuring is fail-soft, similar to standard object lookup foo["bar"], producing undefined values when not found. ([via babeljs.io](http://babeljs.io/docs/learn-es6/#destructuring))
+
+```js
+// Before
+var foo = foobar['foo'];
+var bar = foobar['bar'];
+var baz = foobar['baz'];
+
+// After
+var { foo, bar, baz } = foobar;
+```
