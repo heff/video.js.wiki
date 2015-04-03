@@ -8,6 +8,6 @@ In the source code for Video.js we use ES6 -- new syntax features of the JavaScr
 
 ### `let` and `const`
 
-> Block-scoped binding constructs. let is the new var. const is single-assignment. Static restrictions prevent use before assignment [babeljs.io](http://babeljs.io/docs/learn-es6/#let-const)
+> Block-scoped binding constructs. let is the new var. const is single-assignment. Static restrictions prevent use before assignment ([babeljs.io](http://babeljs.io/docs/learn-es6/#let-const))
 
 ### Destructuring
