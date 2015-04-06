@@ -12,6 +12,7 @@ Google Chrome: video-js can display the video.
 
 same code,same video,Google Chrome can good display,but IE10 can't.
 
-if use "<source src="http://video-js.zencoder.com/oceans-clip.mp4" type='video/mp4' />"; Google Chrome and IE10 all good display
+if use <source src="http://video-js.zencoder.com/oceans-clip.mp4" type='video/mp4' />; 
+Google Chrome and IE10 all good display
 
 how to use video-js in IE10? thx ,please tell how to use.
