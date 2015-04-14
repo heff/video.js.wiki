@@ -25,3 +25,7 @@ var baz = foobar['baz'];
 // After
 var { foo, bar, baz } = foobar;
 ```
+
+### ES6 Classes
+
+We're now using [ES6 Classes](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Classes) to structure the codebase instead of a custom class implementation. 
