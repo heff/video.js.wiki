@@ -1,2 +1,0 @@
-I've been trying to install the VideoJS VAST plugin to my player but can't figure out what files need to be added to my server and where to place the code, can someone please help me out with this? 
-I'd greatly appreciate it. Kenny
