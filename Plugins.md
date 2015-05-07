@@ -66,6 +66,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [projectorjs](https://github.com/FbF/projectorjs): A small no-dependencies JavaScript library that enables the display of overlays on native HTML5 video elements, or (optionally) video elements powered by videojs.
 * [videojs-record](https://github.com/collab-project/videojs-record): A video.js plugin for recording audio/video/image files.
 * [videojs-clarify-annotations](https://github.com/Clarify/videojs-clarify-annotations): A video.js plugin for displaying annotations in the scrubber timeline based on search results from the [Clarify API](http://clarify.io).
+* [videojs-timer](https://github.com/burakbostancioglu/videojs-timer):A video.js plugin for interval based video consumptions.
 
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/mangui/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
