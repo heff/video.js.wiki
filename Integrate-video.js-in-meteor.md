@@ -36,10 +36,10 @@ You could try to just drop the video.js files in your `client` folder but you wi
 There are several ways to solve these two issues.
 
 ### 2.1 Everything in the public directory
-It is the same approach than what I did with my package, except all the file become public. Video.js will then be served as an asset with the execution glitches mentionned above
+It is the same approach than what I did with my package, except all the files become public. Video.js will then be served as an asset with the execution glitches mentionned above.
 
 ### 2.2 Separate the files
-The relative broken links are pointing to e.g. `www.mywebsite.com/lang`. It is then possible to add only the `lang` and `font` folders in the `public` folder. You are then free to put the videojs javascript and css/less files anywhere you want, as long as the load order is respected: video.js must be loaded before its plugins. 
+The relative links are broken and pointing to e.g. `www.mywebsite.com/lang`. This is the path you would you if `lang` folder was in `public` folder. It is then possible to add only the `lang` and `font` folders in the `public` folder and get the relative links working. You are then free to put the videojs javascript and css/less files anywhere you want in your meteor app folder, as long as the load order is respected: video.js must be loaded before its plugins and the assets. 
 
 Meteor has a few rules to deal with the order of the files loaded. My solution to this was this structure:
 
@@ -50,6 +50,8 @@ Meteor has a few rules to deal with the order of the files loaded. My solution t
   * `lib`
     * `video.js`
     * `video._pluginName_.plugin.js`
+  * `styles`
+    * `video-js.css`
 
 ## 3. disclaimer
 
