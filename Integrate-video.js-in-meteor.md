@@ -16,11 +16,11 @@ It gets the job done but it includes all the dist folder, not only minified vers
 
 * https://github.com/nate-strauser/meteor-video-js
 
-Works fine but use a CDN hosted version of video.js. It basically add the CDN script tag in the head of your website
+Works fine but use a CDN hosted version of video.js. It basically adds the CDN script tag in the head of your website
 
 * https://github.com/Billybobbonnet/videojs4meteor/
 
-I did this one in order to fix the mime type errors from GitYong package. It is not an ideal solution. I had to include the video.js files as Meteor assets and load them in the head of the document but it looks like when you add several Javascript files using this method, the effective load order can vary (videojs wasn't loaded in 1/6 of my page load attempts approx)
+I did this one in order to fix the mime type errors from GitYong's package but it isn't an ideal solution. I had to include the video.js files as Meteor assets and load them in the head of the document but it looks like when you add several Javascript files using this method, the effective load order can vary (videojs wasn't loaded in 1/6 of my page load attempts approx)
 
 If I have enough time I will update it accordingly to what I explain below.
 
@@ -58,3 +58,7 @@ Meteor has a few rules to deal with the order of the files loaded. My solution t
 This is just a feedback on my experience dealing with this. I might have misunderstood some elements about Meteor (still not clear on how js assets are loaded). I must also mention that I am just starting on Meteor.
 
 Feel free to edit and improve this guide.
+
+---
+
+Guide contributed by [@Billybobbonnet](http://github.com/Billybobbonnet)
