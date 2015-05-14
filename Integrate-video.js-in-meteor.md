@@ -16,7 +16,7 @@ It gets the job done but it includes all the dist folder, not only minified vers
 
 * https://github.com/nate-strauser/meteor-video-js
 
-Works fine but use a CDN hosted version of video.js. It basically add the CDN script tag in the head of your website
+Works fine but use a CDN hosted version of video.js. It basically adds the CDN script tag in the head of your website
 
 * https://github.com/Billybobbonnet/videojs4meteor/
 
