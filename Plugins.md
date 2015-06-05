@@ -69,7 +69,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-timer](https://github.com/burakbostancioglu/videojs-timer):A video.js plugin for interval based video consumptions.
 
 ## Playback Techs (support media from different sources)
-* [video-js-swf](https://github.com/mangui/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
+* [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
 * [videojs-youtube](https://github.com/eXon/videojs-youtube): Allows you to play YouTube videos within VideoJS.
 * [videojs-vimeo](https://github.com/eXon/videojs-vimeo): Allows you to play Vimeo videos within VideoJS.
 * [videojs-dailymotion](https://github.com/benjipott/video.js-dailymotion): Allows you to play Dailymotion videos within VideoJS.
