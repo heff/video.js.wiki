@@ -50,7 +50,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-akamai-analytics](https://github.com/rsadwick/videojs-akamai-analytics): Akamai Sola Analytics plugin for video.js
 * [videojs-comscore](https://github.com/brandonaaskov/videojs-comscore): Reports to comScore using their latest Streaming Tag SDK
 * [videojs-vr](https://github.com/slawrence/videojs-vr): Project video onto different geometric shapes (Sphere, Cube, Cylinder) and view in 3d with optional Oculus Rift support
-* [video-speed](https://github.com/nicetip/videojs-speed): Adds customizable video-speed control
+* ~~[video-speed](https://github.com/nicetip/videojs-speed): Adds customizable video-speed control.~~ Deprecated. Native support for [playback rates](https://github.com/videojs/video.js/blob/stable/docs/api/vjs.Player.md#playbackrate-rate-) and only works with v4.8.5 for use of mangled properties.
 * [OpenVideoAnnotation](https://github.com/CtrHellenicStudies/OpenVideoAnnotation) - plugin to create annotations in video-js using annotator. Project in: [openvideoannotation.org](http://openvideoannotation.org/)
 * [videojs-overlay](https://github.com/brightcove/videojs-overlay): display simple HTML overlays during video playback.
 * [videojs-seek](https://github.com/aervans/videojs-seek): Seeks to a specific time point specified by a query string parameter.
