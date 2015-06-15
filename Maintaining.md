@@ -16,6 +16,7 @@ you're just looking to get involved with the project, head over to the
 - Run `grunt` to create build/cdn
 - Upload CDN files to AWS minor/patch locations
   - Currently, you need @heff to do this
+  - If you had credentials, you would run `grunt aws_s3:<release type>`
 - Log into fastly.com and purge the CDN
   - Go to "Configure"
   - Click Purge
