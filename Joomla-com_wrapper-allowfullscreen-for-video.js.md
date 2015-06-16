@@ -1,5 +1,5 @@
 -Go to (in joomla files on your host):<br>
-components\com_wrapper\views\wrapper\tmpl\default.php<br>
+## components\com_wrapper\views\wrapper\tmpl\default.php<br>
 -Edit the file default.php<br>
 -And in the line:<br>
 ## < iframe <?php echo $this->wrapper->load; ?><br>
