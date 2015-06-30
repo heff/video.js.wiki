@@ -67,6 +67,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-record](https://github.com/collab-project/videojs-record): A video.js plugin for recording audio/video/image files.
 * [videojs-clarify-annotations](https://github.com/Clarify/videojs-clarify-annotations): A video.js plugin for displaying annotations in the scrubber timeline based on search results from the [Clarify API](http://clarify.io).
 * [videojs-timer](https://github.com/burakbostancioglu/videojs-timer):A video.js plugin for interval based video consumptions.
+* [videojs-vast-vpaid](https://github.com/MailOnline/videojs-vast-vpaid/): A video.js plugin to play VAST and VPAID pre-roll ads. Regarding VPAID we already support Flash ads and are working to support HTML5 ads.
 
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
