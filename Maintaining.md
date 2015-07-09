@@ -13,6 +13,7 @@ you're just looking to get involved with the project, head over to the
 - Log into codeship.io and watch the publishing process
 - Checkout and update stable
 - Run `npm i`
+- Make sure `npm ls --depth=0` output has versions matching the `package.json`
 - Run `grunt` to create build/cdn
 - Upload CDN files to AWS minor/patch locations
   - Currently, you need @heff to do this
