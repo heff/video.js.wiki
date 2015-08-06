@@ -11,7 +11,7 @@ Browsers have some interesting behavior around text tracks / captions. This docu
 
 ## Internet Explorer
 
-- Firefox will not play any track by default unless it has the `default` attribute.
+- IE9, IE10, and IE11 will not play any track by default unless it has the `default` attribute.
 
 ## Safari
 
