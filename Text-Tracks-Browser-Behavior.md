@@ -20,6 +20,6 @@ Browsers have some interesting behavior around text tracks / captions. This docu
 ### iOS
 
 - The list of languages is sorted with alphabetically with the language matching the phone's locale promoted to the top of the list.
-- Choosing a language manually in the native player (iPhone) will set an internal preference at the OS level for captions/subtitles in that language. This preference survives clearing the browser cache and rebooting the phone.
+- Choosing a language manually in the native player (iPhone) will set an internal preference at the OS level for captions in that language. This preference survives clearing the browser cache and rebooting the phone.
 - Using a `default` attribute does not seem to be respected for captions, but is for subtitles. In the case of subtitles, it overrides any previously user-selected language on the next page load.
 - When "Auto (Recommended)" is selected in the captions/subtitles list, the first/locale language captions/subtitles are played.
