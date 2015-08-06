@@ -15,5 +15,6 @@ Browsers have some interesting behavior around text tracks / captions. This docu
 
 ## Safari
 
-- If there is no `<track>` with a `default` attribute, the first `<track>` will be played.
+- On OS X, if there is no `<track>` with a `default` attribute, a `<track>` with `srclang` matching the client's locale (i.e. system locale) will be used. For example, if your system language is French, a `<track>` with `srclang="fr"` will be played without your input.
+- On iOS, if there is no `<track>` with a `default` attribute, the first `<track>` will be played.
 - On iOS, there is always an "Unknown" track that gets added by some mysterious process.
