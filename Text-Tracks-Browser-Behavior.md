@@ -23,3 +23,4 @@ Browsers have some interesting behavior around text tracks / captions. This docu
 - Choosing a language manually in the native player (iPhone) will set an internal preference at the OS level for captions in that language. This preference survives clearing the browser cache and rebooting the phone.
 - Using a `default` attribute does not seem to be respected for captions, but is for subtitles. In the case of subtitles, it overrides any previously user-selected language on the next page load.
 - When "Auto (Recommended)" is selected in the captions/subtitles list, the first/locale language captions/subtitles are played.
+- The "Unknown CC" option appears occasionally and [is an iOS feature](https://developer.apple.com/library/ios/qa/qa1801/_index.html).
