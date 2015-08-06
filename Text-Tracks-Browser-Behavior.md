@@ -3,7 +3,7 @@ Browsers have some interesting behavior around text tracks / captions. This docu
 ## Chrome
 
 - [Open Chromium issue](https://code.google.com/p/chromium/issues/detail?can=2&start=0&num=100&q=captions%20showing&colspec=ID%20Pri%20M%20Week%20ReleaseBlock%20Cr%20Status%20Owner%20Summary%20OS%20Modified&groupby=&sort=&id=388588)
-- If there is no `<track>` with a `default` attribute, a `<track>` with `srclang` matching the client's locale (i.e. system locale) will be used. For example, if your system language is French, a `<track>` with `srclang="fr"` will be played without input from the user.
+- If there is no `<track>` with a `default` attribute, a `<track>` with `srclang` matching the client's locale (i.e. system locale) will be used. For example, if your system language is French, a `<track>` with `srclang="fr"` will be played without your input.
 
 ## Firefox
 
