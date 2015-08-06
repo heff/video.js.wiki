@@ -16,3 +16,4 @@ Browsers have some interesting behavior around text tracks / captions. This docu
 ## Safari
 
 - If there is no `<track>` with a `default` attribute, the first `<track>` will be played.
+- On iOS, there is always an "Unknown" track that gets added by some mysterious process.
