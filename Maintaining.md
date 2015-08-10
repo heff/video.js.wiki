@@ -17,7 +17,7 @@ you're just looking to get involved with the project, head over to the
 - Run `grunt` to create build/cdn
 - Upload CDN files to AWS minor/patch locations
   - Currently, you need @heff to do this
-  - If you had credentials, you would run `grunt aws_s3:<release type>`
+  - If you had credentials, you would run `grunt aws_s3:minor`. Why `minor`? The grunt task updates the files at the version level you specified. When you release a new patch, you want anyone using "4.12/*" URLs to pick it up.
 - Log into fastly.com and purge the CDN
   - Go to "Configure"
   - Click Purge
