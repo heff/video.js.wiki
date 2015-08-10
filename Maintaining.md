@@ -21,5 +21,5 @@ you're just looking to get involved with the project, head over to the
 - Log into fastly.com and purge the CDN
   - Go to "Configure"
   - Click Purge
-  - Add the path you'd like to purge. For example, "4.12/*"
+  - Add the path you'd like to purge. For example, "4.12/video.js", "4.12/video-js.css", and "4.12/video-js.swf"
 You're done!
