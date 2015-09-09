@@ -1,0 +1,1 @@
+I'm very need at function of screen grab (current frap of video). How can i realize this?
