@@ -71,6 +71,7 @@ Larger projects covering common but optional extensions of the player. (See the 
 * [videojs-vast-vpaid](https://github.com/MailOnline/videojs-vast-vpaid/): A video.js plugin to play VAST and VPAID pre-roll ads. Regarding VPAID we already support Flash ads and are working to support HTML5 ads.
 * [videojs-timecode](https://github.com/gasvard/videojs-timecode): Shows current time and duration in a broadcast-style format: hh:mm:ss:ff. Configurable for PAL/PALp/NTSC.
 * [videojs-resolution-switcher](https://github.com/kmoskwiak/videojs-resolution-switcher): A video.js plugin which allows to choose video resolution (works only with video.js v5)
+* [videojs-countdown](https://github.com/mister-ben/videojs-countdown): Autoplay countdown timer that starts when the player is scrolled into view.
 
 ## Playback Techs (support media from different sources)
 * [video-js-swf](https://github.com/videojs/video-js-swf): Allows you to decode HLS videos with Flash within VideoJS.
